@@ -1,86 +1,94 @@
-\# Oasis Pizza — Wood-Fired Dining \& Kitchen Operations Platform (Making Of)
+<!-- Animated Wave Hero Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0A0C,50:6B1226,100:C81D3B&height=210§ion=header&text=OASIS%20PIZZA&fontSize=54&fontColor=F7F3EE&fontAlignY=38&animation=fadeIn&desc=Wood-Fired%20Artisan%20Dining%20%26%20Kitchen%20Command%20Platform&descSize=18&descColor=D8B26E&descAlignY=60" width="100%" alt="Oasis Pizza Banner" />
+</p>
 
+<!-- Animated Typing Subtitle -->
+<p align="center">
+  <a href="https://oibsip-wheat-eta.vercel.app">
+    <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=700&size=22&duration=2800&pause=900&color=C81D3B¢er=true&vCenter=true&multiline=false&width=780&height=45&lines=878%C2%B0F+Wood-Fired+Editorial+Storefront+%2B+Live+Kitchen+Console;4-Step+Custom+Pizza+Studio+with+Real-Time+Peel+Visualizer;3D+Leather-Bound+Menu+Book+%26+Rotating+Signature+Table;Unified+Google+OAuth+(Admin+%C2%B7+Staff+%C2%B7+Customer)+%26+Razorpay" alt="Typing SVG" />
+  </a>
+</p>
 
+<!-- Live Action & Tech Badges -->
+<p align="center">
+  <a href="https://oibsip-wheat-eta.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-oibsip--wheat--eta.vercel.app-C81D3B?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+  <img src="https://img.shields.io/badge/React_18-TypeScript-0B0A0C?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/GSAP_%2B_Lenis-Motion_Engine-6B1226?style=for-the-badge&logo=greensock&logoColor=88CE02" alt="GSAP" />
+  <img src="https://img.shields.io/badge/Node_%2B_Express-MongoDB-0B0A0C?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Razorpay-Verified_Checkout-161318?style=for-the-badge&logo=razorpay&logoColor=3395FF" alt="Razorpay" />
+</p>
 
-A full-stack luxury dining and pizzeria operations platform built from the ground up — combining an editorial, motion-driven customer storefront with a live kitchen command center, custom pizza studio, Razorpay checkout, and role-based Google OAuth.
+---
 
+### Interactive Walkthrough Preview
 
+> *Tip: Convert your walkthrough screen recording to `assets/oasis-demo.gif` (via [ezgif.com](https://ezgif.com/video-to-gif)) and place it in `assets/` so visitors see the rotating table, 3D menu book, and custom pizza studio in motion right here.*
 
-\*\*Live Application:\*\* https://oibsip-wheat-eta.vercel.app
+<p align="center">
+  <img src="./assets/oasis-demo.gif" width="88%" alt="Oasis Pizza Interactive Walkthrough" />
+</p>
 
+---
 
+### What Makes Oasis Pizza Different
 
-This repository documents \*\*how Oasis Pizza was designed and engineered\*\*: architecture decisions, section-by-section build prompts, plain-language pseudocode for the interactive engines, and UI screenshots across the storefront and kitchen consoles. The production source code is kept in a private repository.
+Most restaurant websites stop at a static menu. **Oasis Pizza** connects an editorial, motion-choreographed customer dining storefront directly to a server-authoritative kitchen & inventory command center:
 
+* **Rotating Wood-Fired Signature Table:** Top-down stone table with 8 signature pizzas in orbit, drag/arrow rotation, and an interactive *"View the Pizza"* zoom with flying ingredient sprites.
+* **Set Your Own Table:** Tap dishes to drop plates onto a virtual table with live `×n` badges and a synchronized pre-order ticket.
+* **3D Leather-Bound Menu Book:** Scroll-driven page flips with dynamic spine shadows, chapter jump chips, and zero-depth resting text so typography stays razor-sharp.
+* **4-Step Custom Pizza Studio (`878°F`):** Real-time visual assembly across 5 bases, 5 sauces, 4 cheeses, and 8 fresh toppings with server-calculated pricing.
+* **Unified 3-Tier Google OAuth & Operations Console:** Role-based portals for **Admin**, **Kitchen Staff**, and **Customers** with live order progression, ingredient stock control, immutable audit logs, and automated low-stock alerts.
 
+---
 
-| Layer | Stack \& Details |
+### Explore the Making-Of Blueprint
 
+| Document | What's Inside |
 | :--- | :--- |
+| **[HOW-WE-MADE.md](HOW-WE-MADE.md)** | Design tokens, server-authoritative pricing, mobile `100dvh` UX engineering, & performance fixes |
+| **[PROMPTS.md](PROMPTS.md)** | Section-by-section design & engineering prompts used to build and refine each layer |
+| **[PSEUDOCODE.md](PSEUDOCODE.md)** | Plain-language logic for the rotating table, 3D menu book, custom builder, & checkout pipeline |
 
-| \*\*Frontend \& Motion\*\* | React 18, TypeScript, Vite, Tailwind CSS, Framer Motion, Lenis (weighted smooth scroll), GSAP (`ScrollTrigger`) |
+---
 
-| \*\*Backend \& Database\*\* | Node.js, Express, TypeScript, MongoDB + Mongoose, `node-cron` scheduled stock audits |
+### Storefront & Kitchen Command Gallery
 
-| \*\*Auth \& Payments\*\* | Unified Google OAuth (`Admin`, `Staff`, `Customer` roles), JWT sessions, Razorpay Checkout \& signature verification, Nodemailer alerts |
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./screenshots/01-hero-table.png" alt="Hero Rotating Table" /><br/>
+      <sub><b>01 · Rotating Signature Table</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./screenshots/02-set-table.png" alt="Set Your Own Table" /><br/>
+      <sub><b>02 · Set Your Own Table Pre-Order</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./screenshots/07-menu-book.png" alt="3D Menu Book" /><br/>
+      <sub><b>03 · 3D Leather-Bound Menu Book</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./screenshots/10-custom-builder.png" alt="Custom Pizza Builder" /><br/>
+      <sub><b>04 · 4-Step Custom Pizza Studio (878°F)</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./screenshots/11-admin-dashboard.png" alt="Admin Dashboard" /><br/>
+      <sub><b>05 · Admin Kitchen Command Console</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./screenshots/12-inventory.png" alt="Inventory Management" /><br/>
+      <sub><b>06 · Categorized Ingredient Stock Control</b></sub>
+    </td>
+  </tr>
+</table>
 
-| \*\*Deployment\*\* | Full-stack serverless monorepo deployment on Vercel (`https://oibsip-wheat-eta.vercel.app`) |
-
-
-
-\*\*Explore the Case Study:\*\*
-
-\* \[HOW-WE-MADE.md](HOW-WE-MADE.md) — Architecture, design system, mobile UX engineering, and performance work
-
-\* \[PROMPTS.md](PROMPTS.md) — The section-by-section build \& refinement prompts used during development
-
-\* \[PSEUDOCODE.md](PSEUDOCODE.md) — Plain-language logic behind the interactive UI, custom pizza builder, and operations backend
-
-
-
-\---
-
-
-
-\## Screenshots \& Walkthrough
-
-
-
-\### Customer Storefront
-
-1\. \*\*Hero: Rotating Signature Table (`screenshots/01-hero-table.png`)\*\* — Top-down wood-fired stone table with 8 signature pizzas in orbit, drag/arrow rotation, and an interactive \*"View the Pizza"\* zoom with flying ingredient sprites.
-
-2\. \*\*Set Your Own Table (`screenshots/02-set-table.png`)\*\* — Tap dishes across categories to drop plates onto the table with live `×n` badges and a synchronized pre-order ticket.
-
-3\. \*\*Wood-Fired Kitchen \& Combos (`screenshots/03-kitchen-combos.png`)\*\* — Looping hearth showcase paired with curated feast combos and savings badges.
-
-4\. \*\*Craft \& Kitchen Strips (`screenshots/04-craft-strips.png`)\*\* — Expanding vertical showcase strips highlighting dough fermentation, San Marzano prep, and brick-oven craft.
-
-5\. \*\*Pinned Pairings Reel \& Wavy Ribbon (`screenshots/05-pairings-reel.png`)\*\* — Scroll-pinned horizontal pairing cards with velocity tilt, progress counter, and an interactive wavy SVG ribbon.
-
-6\. \*\*Curated Offers Carousel (`screenshots/06-offers.png`)\*\* — Rounded editorial promo slider with seasonal wood-fired specials.
-
-7\. \*\*3D Leather-Bound Menu Book (`screenshots/07-menu-book.png`)\*\* — Scroll-driven page-turning menu book with chapter chips (`Cover`, `Artisan Classics`, `Wood-Fired Signatures`, `Gourmet Sides`, `Craft Drinks`, `Desserts`).
-
-8\. \*\*Fire \& Steam Split Wipe (`screenshots/08-fire-steam.png`)\*\* — Dual-station draggable comparison handle wiping between the 878°F flame deck and dough-proofing steam.
-
-9\. \*\*Every Night Has a Mood (`screenshots/09-mood-dining.png`)\*\* — Seamless auto-scrolling strip of weekly dining moods that lift and expand details on hover or tap.
-
-
-
-\### Interactive Builder \& Kitchen Command
-
-10\. \*\*4-Step Custom Pizza Studio (`screenshots/10-custom-builder.png`)\*\* — Real-time visual pizza assembly across 5 bases, 5 sauces, 4 cheeses, and 8 fresh toppings with sticky mobile peel preview and server-verified pricing.
-
-11\. \*\*Admin \& Staff Kitchen Command (`screenshots/11-admin-dashboard.png`, `screenshots/12-inventory.png`, `screenshots/13-staff-console.png`)\*\* — Google-authenticated operations portals for live order ticket progression, categorized ingredient stock control, immutable audit logs, and automated low-stock alerts.
-
-
-
-\---
-
-
-
-\*Built and deployed end-to-end by Yeshwanth Akbar — Attur Flagship Kitchen (`92/206, VOC Nagar, Attur, Salem - 636102`).\*
-
-
-
+<!-- Animated Wave Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C81D3B,50:6B1226,100:0B0A0C&height=120§ion=footer" width="100%" alt="Footer Wave" />
+</p>
