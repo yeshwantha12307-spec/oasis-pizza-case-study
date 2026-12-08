@@ -1,0 +1,457 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 940" width="1440" height="940" fill="none" role="img" aria-labelledby="oasis-arch-title oasis-arch-desc">
+  <title id="oasis-arch-title">Oasis Pizza — Full-Stack System &amp; Hero Architecture</title>
+  <desc id="oasis-arch-desc">Decoupled TypeScript full-stack architecture depicting Vercel edge routing, React 18 SPA storefront and operations portal, Express 4 REST and serverless API, Zero-Trust security middlewares, Razorpay HMAC payment verification, Google OAuth 2.0, MongoDB Atlas atomic inventory, and Nodemailer notifications.</desc>
+
+  <defs>
+    <!-- Ambient Obsidian & Wood-Hearth Canvas -->
+    <linearGradient id="canvasBase" x1="0" y1="0" x2="1440" y2="940" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0A0C" />
+      <stop offset="55%" stop-color="#110C10" />
+      <stop offset="100%" stop-color="#0B0A0C" />
+    </linearGradient>
+
+    <radialGradient id="hearthGlowCenter" cx="50%" cy="40%" r="52%">
+      <stop offset="0%" stop-color="#6B1226" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#C81D3B" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0B0A0C" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="champagneGlowTop" cx="84%" cy="14%" r="36%">
+      <stop offset="0%" stop-color="#D8B26E" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#0B0A0C" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Glassmorphic Surfaces -->
+    <linearGradient id="glassSurface" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1B1720" stop-opacity="0.94" />
+      <stop offset="100%" stop-color="#110E14" stop-opacity="0.96" />
+    </linearGradient>
+
+    <linearGradient id="glassInset" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#141118" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#0D0B10" stop-opacity="0.98" />
+    </linearGradient>
+
+    <linearGradient id="headerBarGrad" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#191319" />
+      <stop offset="50%" stop-color="#22121A" />
+      <stop offset="100%" stop-color="#161318" />
+    </linearGradient>
+
+    <!-- Accent Borders & Strokes -->
+    <linearGradient id="champagneBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D8B26E" stop-opacity="0.58" />
+      <stop offset="50%" stop-color="#D8B26E" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#D8B26E" stop-opacity="0.45" />
+    </linearGradient>
+
+    <linearGradient id="crimsonBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C81D3B" stop-opacity="0.65" />
+      <stop offset="50%" stop-color="#6B1226" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#C81D3B" stop-opacity="0.55" />
+    </linearGradient>
+
+    <linearGradient id="flameGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D8B26E" />
+      <stop offset="55%" stop-color="#C81D3B" />
+      <stop offset="100%" stop-color="#6B1226" />
+    </linearGradient>
+
+    <!-- Subtle Dot Grid -->
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.9" fill="#F7F3EE" fill-opacity="0.06" />
+    </pattern>
+
+    <!-- Drop Shadow -->
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.45" />
+    </filter>
+
+    <!-- Arrowhead Markers -->
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#D8B26E" />
+    </marker>
+    <marker id="arrowCrimson" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#C81D3B" />
+    </marker>
+    <marker id="arrowBasil" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2E7D46" />
+    </marker>
+    <marker id="arrowPearl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#D8D0C6" />
+    </marker>
+
+    <style>
+      .f-sans { font-family: 'Plus Jakarta Sans', 'Instrument Sans', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+      .f-mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .eyebrow { font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 1.8px; fill: #D8B26E; }
+      .card-title { font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif; font-size: 15px; font-weight: 800; fill: #F7F3EE; }
+      .sub-title { font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif; font-size: 12.5px; font-weight: 700; fill: #F7F3EE; }
+      .body-text { font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif; font-size: 11px; font-weight: 500; fill: #CFC6BC; }
+      .muted-text { font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif; font-size: 10.2px; font-weight: 500; fill: #9D938B; }
+      .code-text { font-family: 'JetBrains Mono', ui-monospace, Consolas, monospace; font-size: 10px; font-weight: 600; fill: #E6D8C5; }
+      .badge-text { font-family: 'JetBrains Mono', ui-monospace, Consolas, monospace; font-size: 9.5px; font-weight: 700; letter-spacing: 0.6px; }
+    </style>
+  </defs>
+
+  <!-- Canvas Backdrop -->
+  <rect width="1440" height="940" fill="url(#canvasBase)" />
+  <rect width="1440" height="940" fill="url(#dotGrid)" />
+  <rect width="1440" height="940" fill="url(#hearthGlowCenter)" />
+  <rect width="1440" height="940" fill="url(#champagneGlowTop)" />
+
+  <!-- ===================================================================== -->
+  <!-- 1. HERO HEADER BANNER (y: 22 -> 100)                                  -->
+  <!-- ===================================================================== -->
+  <g filter="url(#cardShadow)">
+    <rect x="32" y="22" width="1376" height="78" rx="18" fill="url(#headerBarGrad)" stroke="url(#champagneBorder)" stroke-width="1.2" />
+  </g>
+
+  <!-- Stylized Hearth Pizza Emblem -->
+  <g transform="translate(52, 37)">
+    <circle cx="24" cy="24" r="23" fill="#0B0A0C" stroke="#D8B26E" stroke-width="1.5" />
+    <circle cx="24" cy="24" r="18" fill="#6B1226" fill-opacity="0.45" />
+    <path d="M24 8 L39 36 A18 18 0 0 1 9 36 Z" fill="url(#flameGrad)" />
+    <circle cx="21" cy="24" r="2.8" fill="#F7F3EE" />
+    <circle cx="28" cy="29" r="3.1" fill="#F7F3EE" />
+    <circle cx="19" cy="32" r="2.2" fill="#D8B26E" />
+  </g>
+
+  <text x="114" y="48" class="eyebrow">OASIS INFOBYTE SIP · LEVEL 3 FULL-STACK PLATFORM</text>
+  <text x="114" y="76" class="f-sans" font-size="24" font-weight="900" letter-spacing="0.4" fill="#F7F3EE">OASIS PIZZA — HERO SYSTEM ARCHITECTURE</text>
+
+  <!-- Status Pills in Header -->
+  <g transform="translate(888, 43)">
+    <rect x="0" y="0" width="152" height="34" rx="17" fill="#1E1318" stroke="#C81D3B" stroke-opacity="0.7" />
+    <circle cx="16" cy="17" r="4" fill="#C81D3B" />
+    <text x="28" y="20.5" class="badge-text" fill="#F7F3EE">878°F WOOD HEARTH</text>
+
+    <rect x="164" y="0" width="174" height="34" rx="17" fill="#17161B" stroke="#D8B26E" stroke-opacity="0.65" />
+    <circle cx="180" cy="17" r="4" fill="#D8B26E" />
+    <text x="192" y="20.5" class="badge-text" fill="#D8B26E">ZERO-TRUST PRICING</text>
+
+    <rect x="350" y="0" width="152" height="34" rx="17" fill="#111C15" stroke="#2E7D46" stroke-opacity="0.75" />
+    <circle cx="366" cy="17" r="4" fill="#2E7D46" />
+    <text x="378" y="20.5" class="badge-text" fill="#A9E5BA">VERCEL SERVERLESS</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- 2. LEFT COLUMN: EDGE, ROUTING & RUNTIME TARGETS (x: 32 -> 282)        -->
+  <!-- ===================================================================== -->
+
+  <!-- Card L1: End Users & Viewports -->
+  <g filter="url(#cardShadow)">
+    <rect x="32" y="122" width="250" height="122" rx="16" fill="url(#glassSurface)" stroke="url(#champagneBorder)" stroke-width="1.1" />
+  </g>
+  <text x="48" y="144" class="eyebrow">01 · END CLIENTS</text>
+  <text x="48" y="164" class="card-title">Multi-Device Consumers</text>
+  <text x="48" y="186" class="body-text">• Customers, Staff &amp; Admins</text>
+  <text x="48" y="203" class="body-text">• Desktop (1440×900) &amp; Mobile</text>
+  <text x="48" y="220" class="body-text">• Sticky 375×812 Studio UX</text>
+  <rect x="48" y="229" width="218" height="2" rx="1" fill="#D8B26E" fill-opacity="0.22" />
+
+  <!-- Vertical connector L1 -> L2 -->
+  <line x1="157" y1="244" x2="157" y2="264" stroke="#D8B26E" stroke-width="1.8" marker-end="url(#arrowGold)" />
+
+  <!-- Card L2: Vercel Edge Router -->
+  <g filter="url(#cardShadow)">
+    <rect x="32" y="268" width="250" height="240" rx="16" fill="url(#glassSurface)" stroke="url(#crimsonBorder)" stroke-width="1.2" />
+  </g>
+  <text x="48" y="290" class="eyebrow">02 · EDGE GATEWAY</text>
+  <text x="48" y="310" class="card-title">Vercel Router (v2)</text>
+  <text x="48" y="328" class="code-text" fill="#D8B26E">vercel.json</text>
+
+  <rect x="46" y="340" width="222" height="72" rx="10" fill="url(#glassInset)" stroke="#D8B26E" stroke-opacity="0.25" />
+  <text x="58" y="359" class="code-text" fill="#A9E5BA">/*  →  client/dist</text>
+  <text x="58" y="376" class="muted-text">@vercel/static-build</text>
+  <text x="58" y="393" class="muted-text">SPA index.html, assets, MP4s</text>
+
+  <rect x="46" y="422" width="222" height="72" rx="10" fill="url(#glassInset)" stroke="#C81D3B" stroke-opacity="0.38" />
+  <text x="58" y="441" class="code-text" fill="#F8A1B0">/api/(.*) → api/index.ts</text>
+  <text x="58" y="458" class="muted-text">@vercel/node Serverless Fn</text>
+  <text x="58" y="475" class="muted-text">Exports Express app cleanly</text>
+
+  <!-- Vertical connector L2 -> L3 -->
+  <line x1="157" y1="508" x2="157" y2="528" stroke="#C81D3B" stroke-width="1.8" marker-end="url(#arrowCrimson)" />
+
+  <!-- Card L3: Dual Deployment Modes -->
+  <g filter="url(#cardShadow)">
+    <rect x="32" y="532" width="250" height="230" rx="16" fill="url(#glassSurface)" stroke="url(#champagneBorder)" stroke-width="1.1" />
+  </g>
+  <text x="48" y="554" class="eyebrow">03 · EXECUTION MODES</text>
+  <text x="48" y="574" class="card-title">Dual Runtime Bridge</text>
+
+  <rect x="46" y="588" width="222" height="74" rx="10" fill="url(#glassInset)" stroke="#2E7D46" stroke-opacity="0.45" />
+  <text x="58" y="607" class="sub-title" fill="#A9E5BA">Vercel Production</text>
+  <text x="58" y="625" class="code-text">process.env.VERCEL = 1</text>
+  <text x="58" y="643" class="muted-text">Skips listen() &amp; cron; warms DB</text>
+
+  <rect x="46" y="672" width="222" height="74" rx="10" fill="url(#glassInset)" stroke="#D8B26E" stroke-opacity="0.3" />
+  <text x="58" y="691" class="sub-title" fill="#D8B26E">Local Development</text>
+  <text x="58" y="709" class="code-text">Vite :5173 ↔ API :5000</text>
+  <text x="58" y="727" class="muted-text">Runs node-cron + MemoryDB</text>
+
+  <!-- Edge -> Client & Server Horizontal Connectors -->
+  <line x1="282" y1="362" x2="306" y2="362" stroke="#D8B26E" stroke-width="1.8" marker-end="url(#arrowGold)" />
+  <line x1="282" y1="458" x2="306" y2="458" stroke="#C81D3B" stroke-width="1.8" marker-end="url(#arrowCrimson)" />
+
+  <!-- ===================================================================== -->
+  <!-- 3. CENTER TOP: CLIENT TIER PANEL (x: 308 -> 1072, y: 122 -> 380)      -->
+  <!-- ===================================================================== -->
+  <g filter="url(#cardShadow)">
+    <rect x="308" y="122" width="764" height="258" rx="18" fill="url(#glassSurface)" stroke="url(#champagneBorder)" stroke-width="1.2" />
+  </g>
+  <text x="328" y="146" class="eyebrow">CLIENT TIER · REACT 18 · VITE 6 · TYPESCRIPT · TAILWIND CSS</text>
+  <text x="802" y="146" class="code-text" fill="#D8B26E">Lenis + GSAP ScrollTrigger</text>
+
+  <!-- Context Pills Strip -->
+  <rect x="326" y="156" width="728" height="26" rx="8" fill="#0F0D12" stroke="#D8B26E" stroke-opacity="0.2" />
+  <text x="340" y="173" class="code-text" fill="#D8B26E">Global Contexts:</text>
+  <text x="454" y="173" class="code-text">AuthContext</text>
+  <text x="556" y="173" class="code-text">· CartContext</text>
+  <text x="668" y="173" class="code-text">· FulfillmentContext</text>
+  <text x="824" y="173" class="code-text">· ToastContext</text>
+
+  <!-- Sub-Card C1: Customer Storefront -->
+  <rect x="326" y="190" width="232" height="130" rx="12" fill="url(#glassInset)" stroke="#D8B26E" stroke-opacity="0.25" />
+  <rect x="326" y="190" width="232" height="4" rx="2" fill="#C81D3B" />
+  <text x="340" y="212" class="sub-title">Customer Storefront</text>
+  <text x="340" y="232" class="code-text" fill="#F8A1B0">/ &amp; /menu</text>
+  <text x="414" y="232" class="muted-text">Stone Table + Feed</text>
+  <text x="340" y="250" class="code-text" fill="#F8A1B0">/builder</text>
+  <text x="414" y="250" class="muted-text">4-Step SVG Studio</text>
+  <text x="340" y="268" class="code-text" fill="#F8A1B0">/pizzas/:id</text>
+  <text x="418" y="268" class="muted-text">Ingredient Preview</text>
+  <text x="340" y="286" class="code-text" fill="#F8A1B0">/cart /checkout</text>
+  <text x="448" y="286" class="muted-text">Razorpay Flow</text>
+  <text x="340" y="306" class="muted-text">Strict 100dvh Mobile Drawer</text>
+
+  <!-- Sub-Card C2: Auth & Live Tracking -->
+  <rect x="574" y="190" width="232" height="130" rx="12" fill="url(#glassInset)" stroke="#D8B26E" stroke-opacity="0.25" />
+  <rect x="574" y="190" width="232" height="4" rx="2" fill="#D8B26E" />
+  <text x="588" y="212" class="sub-title">Identity &amp; Order Tracking</text>
+  <text x="588" y="232" class="code-text" fill="#D8B26E">/login /register</text>
+  <text x="706" y="232" class="muted-text">Google + JWT</text>
+  <text x="588" y="250" class="code-text" fill="#D8B26E">/verify-email</text>
+  <text x="692" y="250" class="muted-text">Token Verify</text>
+  <text x="588" y="268" class="code-text" fill="#D8B26E">/orders/:id</text>
+  <text x="682" y="268" class="muted-text">5s Live Stepper</text>
+  <text x="588" y="286" class="code-text" fill="#D8B26E">/profile /orders</text>
+  <text x="706" y="286" class="muted-text">History</text>
+  <text x="588" y="306" class="muted-text">Delivery vs Takeaway Mode</text>
+
+  <!-- Sub-Card C3: Operations Portal -->
+  <rect x="822" y="190" width="232" height="130" rx="12" fill="url(#glassInset)" stroke="#D8B26E" stroke-opacity="0.25" />
+  <rect x="822" y="190" width="232" height="4" rx="2" fill="#2E7D46" />
+  <text x="836" y="212" class="sub-title">Operations Portal</text>
+  <text x="836" y="232" class="code-text" fill="#A9E5BA">/admin</text>
+  <text x="896" y="232" class="muted-text">Revenue &amp; KPIs</text>
+  <text x="836" y="250" class="code-text" fill="#A9E5BA">/admin/orders</text>
+  <text x="942" y="250" class="muted-text">Staff + Admin</text>
+  <text x="836" y="268" class="code-text" fill="#A9E5BA">/admin/inventory</text>
+  <text x="954" y="268" class="muted-text">Stock Adjust</text>
+  <text x="836" y="286" class="code-text" fill="#A9E5BA">/logs &amp; /alerts</text>
+  <text x="952" y="286" class="muted-text">Audit Trail</text>
+  <text x="836" y="306" class="muted-text">ProtectedRole Route Guards</text>
+
+  <!-- API Client Transport Strip -->
+  <rect x="326" y="328" width="728" height="38" rx="10" fill="#171219" stroke="#C81D3B" stroke-opacity="0.45" />
+  <text x="342" y="351" class="code-text" fill="#D8B26E">client/src/api/client.ts</text>
+  <text x="520" y="351" class="body-text">normalizeApiBaseUrl() · Bearer JWT · 12s AbortTimeout · Dev :5000/api | Prod /api</text>
+
+  <!-- ===================================================================== -->
+  <!-- BRIDGE CONNECTORS: CLIENT <-> SERVER (y: 380 -> 418)                  -->
+  <!-- ===================================================================== -->
+  <line x1="460" y1="380" x2="460" y2="416" stroke="#D8B26E" stroke-width="2" marker-end="url(#arrowGold)" marker-start="url(#arrowGold)" />
+  <line x1="920" y1="380" x2="920" y2="416" stroke="#C81D3B" stroke-width="2" marker-end="url(#arrowCrimson)" marker-start="url(#arrowCrimson)" />
+
+  <rect x="526" y="384" width="328" height="26" rx="13" fill="#1D1218" stroke="#C81D3B" stroke-width="1" />
+  <text x="690" y="401" text-anchor="middle" class="code-text" fill="#F7F3EE">HTTPS JSON REST · Bearer JWT · Zero Client Trust</text>
+
+  <!-- ===================================================================== -->
+  <!-- 4. CENTER BOTTOM: SERVER TIER PANEL (x: 308 -> 1072, y: 418 -> 762)   -->
+  <!-- ===================================================================== -->
+  <g filter="url(#cardShadow)">
+    <rect x="308" y="418" width="764" height="344" rx="18" fill="url(#glassSurface)" stroke="url(#crimsonBorder)" stroke-width="1.3" />
+  </g>
+  <text x="328" y="442" class="eyebrow">SERVER TIER · NODE.JS 24 · EXPRESS 4 · TYPESCRIPT 5.7 · ZOD</text>
+  <text x="794" y="442" class="code-text" fill="#A9E5BA">server/src/app.ts → createApp()</text>
+
+  <!-- Security & Serverless Middleware Pipeline -->
+  <rect x="326" y="454" width="728" height="58" rx="12" fill="url(#glassInset)" stroke="#C81D3B" stroke-opacity="0.35" />
+  <text x="340" y="473" class="sub-title" fill="#D8B26E">Security &amp; Cold-Start Middleware Pipeline</text>
+  <text x="706" y="473" class="code-text" fill="#A9E5BA">ensureDBConnection() on /api</text>
+  <text x="340" y="495" class="code-text">helmet  ·  cors(Allowlist)  ·  morgan  ·  authLimiter  ·  zod validate  ·  authenticate JWT  ·  RBAC (admin | staff | customer)</text>
+
+  <!-- Left Server Sub-Panel: REST Routers -->
+  <rect x="326" y="524" width="356" height="222" rx="12" fill="url(#glassInset)" stroke="#D8B26E" stroke-opacity="0.25" />
+  <text x="342" y="546" class="sub-title">Authoritative REST Routers</text>
+
+  <text x="342" y="569" class="code-text" fill="#A9E5BA">/api/health</text>
+  <text x="454" y="569" class="muted-text">Serverless probe &amp; uptime JSON</text>
+
+  <text x="342" y="592" class="code-text" fill="#D8B26E">/api/auth</text>
+  <text x="454" y="592" class="muted-text">register, login, google, verify, me</text>
+
+  <text x="342" y="615" class="code-text" fill="#D8B26E">/api/pizzas</text>
+  <text x="454" y="615" class="muted-text">Craft menu query + Admin CRUD</text>
+
+  <text x="342" y="638" class="code-text" fill="#F8A1B0">/api/builder</text>
+  <text x="454" y="638" class="muted-text">Ingredients + /preview-price math</text>
+
+  <text x="342" y="661" class="code-text" fill="#F8A1B0">/api/orders</text>
+  <text x="454" y="661" class="muted-text">Checkout, /my, kitchen /status/:id</text>
+
+  <text x="342" y="684" class="code-text" fill="#F8A1B0">/api/payments</text>
+  <text x="454" y="684" class="muted-text">/verify (HMAC) &amp; /failed logger</text>
+
+  <text x="342" y="707" class="code-text" fill="#A9E5BA">/api/inventory</text>
+  <text x="454" y="707" class="muted-text">Stock read, /adjust, /logs, /alerts</text>
+
+  <text x="342" y="732" class="muted-text">Zero-trust: Client pricing &amp; roles ignored</text>
+
+  <!-- Right Server Sub-Panel: Core Domain Services -->
+  <rect x="698" y="524" width="356" height="222" rx="12" fill="url(#glassInset)" stroke="#D8B26E" stroke-opacity="0.25" />
+  <text x="714" y="546" class="sub-title">Domain &amp; Infrastructure Services</text>
+
+  <rect x="712" y="558" width="328" height="36" rx="8" fill="#17131B" stroke="#C81D3B" stroke-opacity="0.32" />
+  <text x="724" y="574" class="code-text" fill="#F8A1B0">razorpayService.ts</text>
+  <text x="724" y="587" class="muted-text">orders.create() · timingSafeEqual HMAC SHA-256</text>
+
+  <rect x="712" y="601" width="328" height="36" rx="8" fill="#17131B" stroke="#2E7D46" stroke-opacity="0.35" />
+  <text x="724" y="617" class="code-text" fill="#A9E5BA">inventoryService.ts</text>
+  <text x="724" y="630" class="muted-text">Atomic $inc guard ($gte: qty) + auto-rollback</text>
+
+  <rect x="712" y="644" width="328" height="36" rx="8" fill="#17131B" stroke="#D8B26E" stroke-opacity="0.32" />
+  <text x="724" y="660" class="code-text" fill="#D8B26E">emailService.ts &amp; cronService.ts</text>
+  <text x="724" y="673" class="muted-text">Alert dedup · Auto-resolve · SMTP HTML carrier</text>
+
+  <rect x="712" y="687" width="328" height="44" rx="8" fill="#141118" stroke="#D8B26E" stroke-opacity="0.2" />
+  <text x="724" y="704" class="code-text" fill="#E6D8C5">authController.ts + config/db.ts</text>
+  <text x="724" y="720" class="muted-text">Google Token Verify · Bcrypt 12 · Atlas Pool</text>
+
+  <!-- ===================================================================== -->
+  <!-- 5. RIGHT COLUMN: DATA TIER & EXTERNAL SERVICES (x: 1098 -> 1408)      -->
+  <!-- ===================================================================== -->
+
+  <!-- Horizontal Connectors Server/Client -> External Tier -->
+  <line x1="1072" y1="188" x2="1096" y2="188" stroke="#D8B26E" stroke-width="1.8" marker-end="url(#arrowGold)" />
+  <line x1="1072" y1="330" x2="1096" y2="330" stroke="#C81D3B" stroke-width="1.8" marker-end="url(#arrowCrimson)" />
+  <line x1="1072" y1="530" x2="1096" y2="530" stroke="#2E7D46" stroke-width="2" marker-end="url(#arrowBasil)" marker-start="url(#arrowBasil)" />
+  <line x1="1072" y1="704" x2="1096" y2="704" stroke="#D8B26E" stroke-width="1.8" marker-end="url(#arrowGold)" />
+
+  <!-- Card R1: Google OAuth 2.0 -->
+  <g filter="url(#cardShadow)">
+    <rect x="1098" y="122" width="310" height="126" rx="16" fill="url(#glassSurface)" stroke="url(#champagneBorder)" stroke-width="1.1" />
+  </g>
+  <text x="1116" y="144" class="eyebrow">IDENTITY PROVIDER</text>
+  <text x="1116" y="164" class="card-title">Google OAuth 2.0</text>
+  <text x="1116" y="185" class="code-text" fill="#D8B26E">oauth2.googleapis.com/tokeninfo</text>
+  <text x="1116" y="204" class="body-text">• Validates aud === GOOGLE_CLIENT_ID</text>
+  <text x="1116" y="221" class="body-text">• Auto-maps Admin / Staff / Customer</text>
+  <text x="1116" y="237" class="muted-text">Issues signed 7d JWT + Verified status</text>
+
+  <!-- Card R2: Razorpay Payment Gateway -->
+  <g filter="url(#cardShadow)">
+    <rect x="1098" y="264" width="310" height="132" rx="16" fill="url(#glassSurface)" stroke="url(#crimsonBorder)" stroke-width="1.2" />
+  </g>
+  <text x="1116" y="286" class="eyebrow">PAYMENT GATEWAY</text>
+  <text x="1116" y="306" class="card-title">Razorpay (Test Mode)</text>
+  <text x="1116" y="327" class="body-text">• Public Key ID + Server Order ID only</text>
+  <text x="1116" y="344" class="body-text">• HMAC-SHA256 signature verification</text>
+  <text x="1116" y="361" class="code-text" fill="#F8A1B0">crypto.timingSafeEqual()</text>
+  <text x="1116" y="381" class="muted-text">Idempotent verify guard; secret server-only</text>
+
+  <!-- Card R3: MongoDB Atlas & Mongoose ODM -->
+  <g filter="url(#cardShadow)">
+    <rect x="1098" y="412" width="310" height="222" rx="16" fill="url(#glassSurface)" stroke="#2E7D46" stroke-opacity="0.7" stroke-width="1.3" />
+  </g>
+  <text x="1116" y="434" class="eyebrow">PERSISTENCE LAYER · 7 MODELS</text>
+  <text x="1116" y="454" class="card-title">MongoDB Atlas &amp; Mongoose</text>
+
+  <rect x="1114" y="468" width="278" height="96" rx="10" fill="url(#glassInset)" stroke="#2E7D46" stroke-opacity="0.35" />
+  <text x="1126" y="488" class="code-text" fill="#A9E5BA">User</text>
+  <text x="1220" y="488" class="muted-text">Roles, Google ID, Tokens</text>
+  <text x="1126" y="506" class="code-text" fill="#A9E5BA">Pizza · Inventory</text>
+  <text x="1256" y="506" class="muted-text">5 Bases, 5 Sauces+</text>
+  <text x="1126" y="524" class="code-text" fill="#A9E5BA">Order · Payment</text>
+  <text x="1244" y="524" class="muted-text">Immutable Snapshots</text>
+  <text x="1126" y="542" class="code-text" fill="#A9E5BA">InventoryLog</text>
+  <text x="1232" y="542" class="muted-text">Audit + InventoryAlert</text>
+
+  <text x="1116" y="584" class="body-text">• Atomic findOneAndUpdate ($inc)</text>
+  <text x="1116" y="601" class="body-text">• Warm serverless connection pool</text>
+  <text x="1116" y="618" class="muted-text">Dev fallback: MongoMemoryServer + Seed</text>
+
+  <!-- Card R4: Email Carrier -->
+  <g filter="url(#cardShadow)">
+    <rect x="1098" y="650" width="310" height="112" rx="16" fill="url(#glassSurface)" stroke="url(#champagneBorder)" stroke-width="1.1" />
+  </g>
+  <text x="1116" y="672" class="eyebrow">NOTIFICATIONS &amp; ALERTS</text>
+  <text x="1116" y="692" class="card-title">SMTP / Ethereal Carrier</text>
+  <text x="1116" y="712" class="body-text">• Nodemailer Verification &amp; Receipts</text>
+  <text x="1116" y="729" class="body-text">• Low-Stock Email → ADMIN_ALERT_EMAIL</text>
+  <text x="1116" y="747" class="muted-text">Sandbox Ethereal zero-config fallback</text>
+
+  <!-- ===================================================================== -->
+  <!-- 6. BOTTOM PIPELINE: ZERO-TRUST ORDER & STOCK FLOW (y: 782 -> 916)     -->
+  <!-- ===================================================================== -->
+  <g filter="url(#cardShadow)">
+    <rect x="32" y="782" width="1376" height="134" rx="18" fill="url(#glassSurface)" stroke="url(#champagneBorder)" stroke-width="1.2" />
+  </g>
+  <text x="52" y="805" class="eyebrow">END-TO-END AUTHORITATIVE ORDER, PAYMENT &amp; ATOMIC INVENTORY FLOW</text>
+  <text x="1220" y="805" class="code-text" fill="#A9E5BA">19/19 Vitest Passing</text>
+
+  <!-- 6 Stage Boxes (w=200, gap=27, start x=52) -->
+  <!-- Stage 1 -->
+  <rect x="52" y="818" width="200" height="80" rx="12" fill="url(#glassInset)" stroke="#D8B26E" stroke-opacity="0.32" />
+  <text x="66" y="838" class="code-text" fill="#D8B26E">01 · CHECKOUT</text>
+  <text x="66" y="857" class="sub-title">Cart Submission</text>
+  <text x="66" y="875" class="code-text">POST /api/orders</text>
+  <text x="66" y="890" class="muted-text">Sends IDs &amp; Qty only</text>
+
+  <line x1="252" y1="858" x2="275" y2="858" stroke="#D8B26E" stroke-width="1.8" marker-end="url(#arrowGold)" />
+
+  <!-- Stage 2 -->
+  <rect x="279" y="818" width="200" height="80" rx="12" fill="url(#glassInset)" stroke="#D8B26E" stroke-opacity="0.32" />
+  <text x="293" y="838" class="code-text" fill="#D8B26E">02 · SERVER AUTH</text>
+  <text x="293" y="857" class="sub-title">Stock &amp; Price Calc</text>
+  <text x="293" y="875" class="muted-text">DB pricing + 5% GST</text>
+  <text x="293" y="890" class="muted-text">Creates Razorpay Order</text>
+
+  <line x1="479" y1="858" x2="502" y2="858" stroke="#C81D3B" stroke-width="1.8" marker-end="url(#arrowCrimson)" />
+
+  <!-- Stage 3 -->
+  <rect x="506" y="818" width="200" height="80" rx="12" fill="url(#glassInset)" stroke="#C81D3B" stroke-opacity="0.45" />
+  <text x="520" y="838" class="code-text" fill="#F8A1B0">03 · PAYMENT UI</text>
+  <text x="520" y="857" class="sub-title">Razorpay Modal</text>
+  <text x="520" y="875" class="muted-text">PENDING_PAYMENT</text>
+  <text x="520" y="890" class="muted-text">Receives signature</text>
+
+  <line x1="706" y1="858" x2="729" y2="858" stroke="#C81D3B" stroke-width="1.8" marker-end="url(#arrowCrimson)" />
+
+  <!-- Stage 4 -->
+  <rect x="733" y="818" width="200" height="80" rx="12" fill="url(#glassInset)" stroke="#C81D3B" stroke-opacity="0.45" />
+  <text x="747" y="838" class="code-text" fill="#F8A1B0">04 · CRYPTO VERIFY</text>
+  <text x="747" y="857" class="sub-title">HMAC SHA-256</text>
+  <text x="747" y="875" class="code-text">/api/payments/verify</text>
+  <text x="747" y="890" class="muted-text">Idempotent + TimingSafe</text>
+
+  <line x1="933" y1="858" x2="956" y2="858" stroke="#2E7D46" stroke-width="1.8" marker-end="url(#arrowBasil)" />
+
+  <!-- Stage 5 -->
+  <rect x="960" y="818" width="200" height="80" rx="12" fill="url(#glassInset)" stroke="#2E7D46" stroke-opacity="0.5" />
+  <text x="974" y="838" class="code-text" fill="#A9E5BA">05 · ATOMIC STOCK</text>
+  <text x="974" y="857" class="sub-title">Deduct &amp; Audit Log</text>
+  <text x="974" y="875" class="muted-text">$inc + Rollback Guard</text>
+  <text x="974" y="890" class="muted-text">Writes InventoryLog</text>
+
+  <line x1="1160" y1="858" x2="1183" y2="858" stroke="#2E7D46" stroke-width="1.8" marker-end="url(#arrowBasil)" />
+
+  <!-- Stage 6 -->
+  <rect x="1187" y="818" width="200" height="80" rx="12" fill="url(#glassInset)" stroke="#2E7D46" stroke-opacity="0.6" />
+  <text x="1201" y="838" class="code-text" fill="#A9E5BA">06 · LIVE HEARTH</text>
+  <text x="1201" y="857" class="sub-title">5-Step Kitchen Track</text>
+  <text x="1201" y="875" class="muted-text">PLACED → PREPARING</text>
+  <text x="1201" y="890" class="muted-text">BAKING → DELIVERED</text>
+</svg>
